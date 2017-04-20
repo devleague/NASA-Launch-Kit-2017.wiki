@@ -33,3 +33,14 @@
 1. From your Mode dashboard, click on Personal under Spaces on the left sidebar.  You should see your Untitled Report.
 1. If you click on the pencil, you're brought back to the SQL editor.
 1. On the left sidebar, if you hover over Untitled Report, an icon of three dots should appear.  Clicking on the icon will give you the option to rename your report and add a description to it.
+
+### Add a New Public Dataset to Mode:
+
+1. From your Mode dashboard, click on your name on the left sidebar and select the Contribute a Public Dataset option from the list that appears.
+1. Click the Choose and Upload button on the new page and select the CSV file that you wish to upload.
+1. Once the upload completes, you're presented with the option to customize the column names and data types.  Feel free to do so as you see fit.
+1. At the bottom of the Customize Columns page, you can a) click the "I'd like to start over" link to cancel your contribution or b) acknowledge that the dataset will be public to all Mode users and click Finish Import.
+1. If your dataset is large enough, Mode will inform you that it may take a few minutes to complete, asking you to "refresh this page for status updates."  If so, be sure to refresh.
+1. You should now see your table with a preview of the data at `your_schema_name.your_table_name`.  Click on the Query button to begin a new report with your dataset.
+1. You are then brought to the SQL editor.  Now, if you search for your table within the Mode Public Warehouse on the right sidebar, you should be able to find it.
+
