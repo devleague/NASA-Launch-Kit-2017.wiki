@@ -6,7 +6,7 @@
 1. Skip the step to invite teammates and continue to your home page instead of connecting a database to Mode.
 1. Grats!  You now have an account and are ready for the next set of steps.
 
-### Access the Python Notebook on Mode:
+### Access the Python Notebook:
 
 1. From your Mode dashboard, click on the green and white plus icon in the top right corner to create a new report.
 1. You're brought to the SQL editor and should see Reporting, Notebook, and Queries on the left sidebar and the Mode Public Warehouse on the right sidebar.
@@ -19,7 +19,7 @@
 1. Mode also says that to access your dataset, simply provide the name of the query within brackets.  So within the next blank input cell, type `datasets['Query 1']` and then, to execute the Python code, either a) click Run on the tooltip that appears or b) press Shift+Enter.
 1. Now you should see all 10 columns, the first 30 rows, and the last 30 rows of data from the Meteorite Landings dataset.
 
-### Intro to the Python Notebook on Mode:
+### Intro to the Python Notebook:
 
 1. Any changes you make are automatically saved.  The Python Notebook, just like the Jupyter Notebook, is made up of multiple cells.  The notebook keeps track of which cells have run and in what order (hence the numeric labels on the inputs and outputs).
 1. If you switch between the first two cell inputs and run, say `datasets['Query 1'].head()` first (in the second input cell) and then run `datasets` second, you'll see that the second cell now has a lower number than the first cell: input cells 1 and 2 now become 4 and 3, respectively.
@@ -27,3 +27,9 @@
 1. If you click on Restart Session, however, and then click Run Notebook, you should see that the numbering is now as if you had run the notebook for the first time (cells are now 1 and 2 from top to bottom).
 1. The last option on the top is Export, which you can use to download a Python file for the code (does not export the Markdown cells) or a CSV file for the dataset used within the notebook.
 1. When clicking on an input cell, you're provided with a tooltip to Run the cell, Freeze the cell (ignore re-running it), use Markdown or Python within the cell, Fold the cell (hide it from view but still run it), or Delete the cell.
+
+### Access and Rename Saved Reports:
+
+1. From your Mode dashboard, click on Personal under Spaces on the left sidebar.  You should see your Untitled Report.
+1. If you click on the pencil, you're brought back to the SQL editor.
+1. On the left sidebar, if you hover over Untitled Report, an icon of three dots should appear.  Clicking on the icon will give you the option to rename your report and add a description to it.
