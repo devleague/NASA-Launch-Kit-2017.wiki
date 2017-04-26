@@ -1,1 +1,6 @@
-# TODO
+### Download and Install Anaconda
+1. Visit https://www.continuum.io/downloads and download the appropriate Anaconda installer for your system.  Since we're using Python 3.x in the tutorial, download the Python 3.6 version.  The rest of these instructions are for macOS.  Click [here](https://docs.continuum.io/anaconda/install-windows) to view Windows instructions, [here](https://docs.continuum.io/anaconda/install-linux) for Linux instructions.
+1. After the download completes, run the installer by following the [macOS graphical install](https://docs.continuum.io/anaconda/install-macos) section.  When prompted, select a folder to install the `anaconda` folder to (select your home folder for now).  Complete the installation without customization.
+1. Now open a terminal and type `python --version`, and you should receive the following output: `Python 3.6.0 :: Anaconda 4.3.0 (x86_64)`.
+1. If you don't see `Anaconda` in the output, you'll have to add the Anaconda executables folder to your environment's `PATH` variable, as follows: `PATH=$HOME/anaconda/bin:$PATH`.  Verify this with `echo $PATH` to see that the `~/anaconda/bin` folder is now listed first.  The Python binary executed on a Mac is determined by the first folder found in the `PATH` that contains a Python binary.  Note that if you close your terminal, you may have to repeat this step again in a new terminal window.
+1. Repeat step 3 again to verify that Anaconda is now properly installed on your system.
