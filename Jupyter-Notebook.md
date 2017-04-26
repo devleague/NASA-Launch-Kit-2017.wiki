@@ -14,4 +14,6 @@
 1. Once the packages are installed, start a Jupyter Notebook server with the command `jupyter notebook`.  (The directory you run the command in doesn't matter - you can still navigate your file system with the web UI that Jupyter provides.)  A new tab is opened in your default browser at http://localhost:8888/tree (port 8888 is the default).  Note that if you run `jupyter notebook` again from any directory, Jupyter is smart enough to know which ports are in use and will run the server on the next available port.
 1. Within the web UI, you can now access an existing Jupyter Notebook by clicking on a filename with the extension `.ipynb`.
 1. Or you can create a new notebook by selecting New > Python 3 (under Notebooks).  It is named `Untitled.ipynb` by default and saved to the current directory that you have traveled to before clicking on New.
-1. Now you can follow along in the tutorial notebook at https://github.com/devleague/NASA-Launch-Kit-2017/blob/master/Meteorite%20Visualizations%20with%20Python.ipynb.
+1. Now you can follow along with the tutorial notebook at https://github.com/devleague/NASA-Launch-Kit-2017/blob/master/Meteorite%20Visualizations%20with%20Python.ipynb.
+1. When you're done making changes to a notebook, within the notebook, you'll want to click on File > Save and Checkpoint in the top left-hand corner.
+1. And if you're done running the server, within the terminal window running the server, press `Ctrl+C` and you'll see `Shutdown this notebook server (y/[n])?` as output.  Enter `y` to shut down the server.
